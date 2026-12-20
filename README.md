@@ -62,7 +62,7 @@ Networking| TCP/IP, DNS, VPN, LAN/WAN, SSH, RDP
 📫 Connect with me
 
 - LinkedIn: https://linkedin.com/in/sidaray-khilare-923a6815a
-- GitHub: https://github.com/siddu-sudo
+- GitHub: https://github.com/sudo-siddu
 - Blog: https://sidaraykhilare.blogspot.com
 
 ---
